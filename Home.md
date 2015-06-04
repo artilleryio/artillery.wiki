@@ -1,4 +1,14 @@
-Welcome to the minigun wiki!
+```
+             _           _
+            (_)         (_)
+ _ __ ___    _   _ __    _    __ _   _   _   _ __
+| '_ ` _ \  | | | '_ \  | |  / _` | | | | | | '_ \
+| | | | | | | | | | | | | | | (_| | | |_| | | | | |
+|_| |_| |_| |_| |_| |_| |_|  \__, |  \__,_| |_| |_|
+                              __/ |
+                             |___/
+```
 
-[Quickstart](quickstart)
-[JSON](jsonformat)
+Welcome to the **minigun** wiki!
+
+- [Quickstart](quickstart)
