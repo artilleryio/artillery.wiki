@@ -11,4 +11,4 @@
 
 Welcome to the **minigun** wiki!
 
-- [Quickstart](quickstart)
+- [Quickstart](Quickstart-Guide)
