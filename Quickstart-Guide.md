@@ -1,6 +1,6 @@
 # Quickstart Guide
 
-## Install
+## Install Minigun
 
 **minigun** is available via [npm](http://npmjs.org).
 
@@ -8,21 +8,57 @@ If you already have Node.js installed, you can install Minigun by running:
 
 `npm install -g minigun`
 
-### Installing Node.js and npm
+**Need to install Node.js?**
 
 If you need to install Node.js and npm, you can do it by running:
 
-`apt-get install nodejs npm nodejs-legacy` on Ubuntu
+- `apt-get install nodejs npm nodejs-legacy` on Ubuntu
+- `yum install nodejs` on CentOS
+- `brew install node` on OSX
 
-or `brew install node` on OSX
+## Run a quick test
 
-## Run
+Minigun has a `quick` mode which allows you to use it in a way similar to `ab`.
 
-You can run a test script described in `hello.json` with:
+```
+minigun quick --duration 60 --rate 20 http://my.app.dev/api/resource
+```
 
-`minigun run hello.json`
+Will send 20 GET requests to `http://my.app.dev/api/resource` for 60 seconds.
 
-Where `hello.json` is your tests script that contains something like:
+Minigun will print stats as it's running the test, and an aggregate summary at the end. It will looks like something like this:
+
+```
+Complete report @ 2015-10-19T19:31:03.945Z
+  Scenarios launched: 1141
+  Scenarios completed: 1141
+  Number of requests made: 1141
+  RPS: 18.85
+  Request latency:
+    min: 327.29
+    max: 1401.63
+    median: 334.35
+    p95: 442.13
+    p99: 625.12
+  Scenario duration:
+    min: 329.2
+    max: 1915.31
+    median: 337.68
+    p95: 456.2
+    p99: 945.86
+  Codes:
+    200: 1141
+```
+
+## Run a more complex script
+
+You can run a more complex test script in a file `hello.json` with:
+
+```
+minigun run hello.json
+```
+
+Where your `hello.json` contains this:
 
 ```javascript
 {
@@ -48,14 +84,16 @@ Where `hello.json` is your tests script that contains something like:
 }
 ```
 
-In this script, we specify that we are testing a service running on `127.0.0.1:3000` which will be talking to over HTTP (HTTPS is also supported, and support for WebSocket is on the roadmap). We define one load phase, which will last 120 seconds with 10 new virtual users arriving every second (on average).
+In this script, we specify that we are testing a service running on `127.0.0.1:3000` which will be talking to over HTTP. We define one load phase, which will last 120 seconds with 10 new virtual users arriving every second (on average).
 
 Then we define one possible scenario for every new virtual user to pick from, which consists of one GET request.
 
-## Intermediate stats & report
-
-TODO
-
 ## Next
 
-TODO
+1. Generate a graphical report
+  Create a report from the JSON stats file that Minigun outputs for a test run with:
+  ```
+  minigun report minigun_report.json
+  ```
+2. Read about [scripting more complex scenarios](https://github.com/shoreditch-ops/minigun#http-features) with Minigun.
+
