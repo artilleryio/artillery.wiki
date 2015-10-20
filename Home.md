@@ -12,3 +12,4 @@
 Welcome to the **minigun** wiki!
 
 - [Quickstart Guide](Quickstart-Guide)
+- [HTTP Features](HTTP-Features)
