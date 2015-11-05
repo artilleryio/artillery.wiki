@@ -25,7 +25,7 @@ POST arbitrary data:
 {"post":
   {
     "url": "/test",
-    "body": "name=hassy&occuptaion=software%20developer"
+    "body": "name=hassy&occupation=software%20developer"
   }
 }
 ```
