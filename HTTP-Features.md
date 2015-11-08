@@ -118,7 +118,27 @@ behavior (for testing in a staging environment for example):
 }
 ```
 
-## Dynamic payloads
+## Inline variables
+
+Variables can defined in the `config.variables` section of a script and used in subsequent request templates.
+
+```
+{
+  "config": {
+    "target": "http://app01.local.dev",
+    "phases": [ {"duration": 300, "arrivalRate": 25} ],
+    "variables": {
+      "postcode": ["SE1", "EC1", "E8", "WH9"],
+      "id": ["8731", "9965", "2806"]
+    }
+  }
+}
+```
+
+The variables can then be used in templates as normal with for example `{{ id }}` and `{{ postcode }}`.
+
+
+## Variables from a file
 
 You can create variables to use in your scenarios with values from an external CSV file.
 
