@@ -52,13 +52,32 @@ Complete report @ 2015-10-19T19:31:03.945Z
 
 ## Run a more complex script
 
-You can run a more complex test script in a file `hello.json` with:
+You can run a more complex test script in a YAML or JSON file (e.g. `hello.yml`) with:
 
 ```
-minigun run hello.json
+minigun run hello.yml
 ```
 
-Where your `hello.json` contains this:
+Where your `hello.yml` contains this:
+
+```yml
+config:
+  target: 'http://127.0.0.1:3000'
+  phases: 
+    - duration: 120
+      arrivalRate: 10
+  defaults: 
+    headers: 
+      content-type: application/json
+      x-my-service-auth: '987401838271002188298567'
+
+scenarios:
+  - flow:
+    - get:
+        url: "/test"
+```
+
+Or the *double-quote-heavy* equivalent JSON version — `hello.json`:
 
 ```javascript
 {
