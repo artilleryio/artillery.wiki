@@ -114,5 +114,5 @@ Then we define one possible scenario for every new virtual user to pick from, wh
   ```
   minigun report minigun_report.json
   ```
-2. Read about [scripting more complex scenarios](https://github.com/shoreditch-ops/minigun#http-features) with Minigun.
+2. Read about [scripting more complex scenarios](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features) with Minigun.
 
