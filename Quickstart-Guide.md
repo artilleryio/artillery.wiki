@@ -15,6 +15,7 @@ If you need to install Node.js and npm, you can do it by running:
 - `apt-get install nodejs npm nodejs-legacy` on Ubuntu
 - `yum install nodejs` on CentOS
 - `brew install node` on OSX
+- `pacman -S nodejs` on ArchLinux
 
 ## Run a quick test
 
