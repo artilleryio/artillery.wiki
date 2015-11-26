@@ -137,6 +137,33 @@ A "flow" is an array of request descriptors, which are objects describing reques
 
 ## Environments
 
+You can specify a number of named environments with associated configuration. E.g.:
+
+```
+{
+  "config": {
+      "target": "http://wontresolve.local:3003",
+      "phases": [
+        {"duration": 10, "arrivalRate": 1}
+      ],
+      "environments": {
+        "production": {
+          "target": "http://wontresolve.prod:44321"
+        },
+        "staging": {
+          "target": "http://127.0.0.1:3003",
+          "phases": [
+            {"duration": 20, "arrivalRate": 1}
+          ]
+        }
+      }
+  },
+  "scenarios": [
+     ...
+```
+
+Choose an environment on the command line with the `-e` argument; e.g. `-e staging`.
+
 ## Next
 
 1. Generate a graphical report
