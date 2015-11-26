@@ -108,6 +108,28 @@ In this script, we specify that we are testing a service running on `127.0.0.1:3
 
 Then we define one possible scenario for every new virtual user to pick from, which consists of one GET request.
 
+## Command-Line Reference
+
+```sh
+$ minigun --help
+
+  Usage: minigun [options] [command]
+
+
+  Commands:
+
+    run [options] <script>  Run a test script. Example: `minigun run benchmark.json`
+    quick [options] <url>   Run a quick test without writing a test script
+    report <file>           Create a report from a JSON file created by "minigun run"
+    convert <file>          Convert JSON to YAML and vice versa
+    dino [options]          Show dinosaur of the day
+
+  Options:
+
+    -h, --help     output usage information
+    -V, --version  output the version number
+```
+
 ## Script Reference
 
 A Minigun script is made up of `config` and `scenarios` sections.
