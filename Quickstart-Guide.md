@@ -147,7 +147,7 @@ The following keys are permissible per phase:
 
 You can specify a number of named environments with associated configuration. E.g.:
 
-```
+```javascript
 {
   "config": {
       "target": "http://wontresolve.local:3003",
