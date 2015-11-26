@@ -1,5 +1,17 @@
 # HTTP Features
 
+## Reference
+
+Each object in the `flow` array contains one key representing the HTTP method (`get`, `put`, `post` and `delete` are supported), and the value is an object describing the request, supporting the following keys:
+
+- `url` - the request URL; it will be appended to the `target` but can be fully qualified also
+- `json` - a JSON object to be sent in the request body
+- `body` - arbitrary data to be sent in the request body
+- `headers` - a JSON object describing header key-value pairs
+- `cookie`
+- `capture` - use this to capture values from the JSON response body of a request and store in variables
+- `match`
+
 ## GET/POST/PUT/DELETE
 
 Send a GET request:
@@ -180,15 +192,3 @@ Then tell `minigun` to use the payload file:
 ```shell
 minigun run my_test.json -p pets.csv
 ```
-
-## Reference
-
-Each object in the `flow` array contains one key representing the HTTP method (`get`, `put`, `post` and `delete` are supported), and the value is an object describing the request, supporting the following keys:
-
-- `url` - the request URL; it will be appended to the `target` but can be fully qualified also
-- `json` - a JSON object to be sent in the request body
-- `body` - arbitrary data to be sent in the request body
-- `headers` - a JSON object describing header key-value pairs
-- `cookie`
-- `capture` - use this to capture values from the JSON response body of a request and store in variables
-- `match`
