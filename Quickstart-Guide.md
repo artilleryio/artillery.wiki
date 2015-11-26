@@ -135,6 +135,14 @@ A "flow" is an array of request descriptors, which are objects describing reques
 
 ## Phases
 
+A phase is a period of the load test that can be named and have timing parameters. This can be used to do things like having a ramp-up phase following by a more intense phase.
+
+The following keys are permissible per phase:
+
+- `name` - a name for the phase, e.g. "rampup"
+- `duration` - the duration of the phase, in seconds
+- `arrivalRate` - the number of simulated users that will arrive per second
+
 ## Environments
 
 You can specify a number of named environments with associated configuration. E.g.:
