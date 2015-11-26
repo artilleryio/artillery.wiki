@@ -114,14 +114,14 @@ A Minigun script is made up of `config` and `scenarios` sections.
 
 ### `config` (optional)
 
-- `target`
-- `environments`
-- `phases`
-- `payload`
-- `defaults`
-- `ensure`
-- `mode`
-- `tls`
+- `target` - base URL for all requests in this script
+- `environments` - specify a list of environments, and associated target URLs; see below
+- `phases` - specify the duration of the test and frequency of requests; see below
+- `payload` - used for importing variables from a CSV file; see below
+- `defaults` - set default headers that will apply to all HTTP requests
+- `ensure` - cause Minigun to return with a non-zero error code under certain result conditions. Useful for CI
+- `mode` - distribution mode used to spread requests over the duration of the test. Can be `poisson` or `uniform`. Defaults to `poisson`
+- `tls` - configure how Minigun handles self-signed certificates. See [HTTP Features](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features)
 
 ### `scenarios` (required)
 
@@ -131,7 +131,11 @@ A scenario is a sequence of steps that need to be run sequentially, and represen
 
 #### `flow`
 
-A "flow" is an array of request descriptors, which are objects describing requests. See the HTTP and WebSocket feature pages for details of these objects.
+A "flow" is an array of request descriptors, which are objects describing requests. See the [HTTP](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features) and [WebSocket](https://github.com/shoreditch-ops/minigun/wiki/WebSocket-Features) feature pages for details of these objects.
+
+## Phases
+
+## Environments
 
 ## Next
 
