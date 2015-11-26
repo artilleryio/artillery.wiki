@@ -134,7 +134,7 @@ behavior (for testing in a staging environment for example):
 
 Variables can defined in the `config.variables` section of a script and used in subsequent request templates.
 
-```
+```javascript
 {
   "config": {
     "target": "http://app01.local.dev",
