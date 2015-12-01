@@ -155,6 +155,16 @@ A scenario is a sequence of steps that need to be run sequentially, and represen
 
 A "flow" is an array of request descriptors, which are objects describing requests. See the [HTTP](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features) and [WebSocket](https://github.com/shoreditch-ops/minigun/wiki/WebSocket-Features) feature pages for details of these objects.
 
+#### `think`
+
+You can use a `think` step in a flow to have minigun pause between steps. Simply add:
+
+```javascript
+{ "think": 1 }
+```
+
+...to add such a delay (in seconds) to your flow.
+
 ## Phases
 
 A phase is a period of the load test that can be named and have timing parameters. This can be used to do things like having a ramp-up phase following by a more intense phase.
