@@ -19,7 +19,7 @@
 
 Minigun is a command-line tool that can make HTTP requests and make lots of them very quickly (it also supports WebSockets and HTTP/2 and can be extended for any other protocol). It can be scripted to run complex transactional scenarios, and also has an `ab`-like mode for ad-hoc testing. It provides detailed statistics to help you analyse performance. It is written in Node.js and is open-source.
 
-## Contents
+## Table Of Contents
 
 - [Quickstart Guide](Quickstart-Guide)
 - [HTTP Features](HTTP-Features)
