@@ -22,5 +22,6 @@ Minigun is a command-line tool that can make HTTP requests and make lots of them
 ## Table Of Contents
 
 - [Quickstart Guide](Quickstart-Guide)
+- [Minigun Script Reference](Reference)
 - [HTTP Features](HTTP-Features)
 - [WebSocket Features](WebSocket-Features)
