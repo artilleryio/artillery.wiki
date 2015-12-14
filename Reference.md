@@ -2,7 +2,7 @@
 
 A Minigun script is made up of `config` and `scenarios` sections.
 
-### `config` (optional)
+### `config`
 
 - `target` - base URL for all requests in this script. Examples: `http://myapp.staging.local` or `ws://127.0.0.1`.
 - `environments` - specify a list of environments, and associated target URLs; see below
@@ -37,7 +37,7 @@ You can use a `think` step in a flow to have minigun pause between steps. Simply
 
 A phase is a period of the load test that can be named and have timing parameters. This can be used to do things like having a ramp-up phase following by a more intense phase.
 
-Three kinds of phases are supported:
+`config.phases` is an array of phase definitions that Minigun goes through sequentially. Three kinds of phases are supported:
 
 1. `arrivalRate` - specify the arrival rate of virtual users for a duration of time.
 2. `arrivalCount` - specify the number of users to create over a period of time.
@@ -64,6 +64,25 @@ Arrival phases can be named, for example:
 
 ```javascript
 { "duration": 180, "arrivalRate": 10, "name": "Warm-up" }
+```
+
+Putting it all together:
+
+```javascript
+{
+  "config": {
+    "target": "http://myapp.staging.local",
+    "phases": [
+      {"duration": 300, "arrivalRate": 5, "name": "Warm-up"},
+      {"pause": 10},
+      {"duration": 60, "arrivalCount": 30 },
+      {"duration": 600, "arrivalRate": 50, "name": "High load phase"}
+    ]
+  },
+  "scenarios": [
+    // scenario definitions
+  ]
+}
 ```
 
 ## Environments
