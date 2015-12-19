@@ -40,6 +40,7 @@ A phase is a period of the load test that can be named and have timing parameter
 `config.phases` is an array of phase definitions that Minigun goes through sequentially. Three kinds of phases are supported:
 
 1. `arrivalRate` - specify the arrival rate of virtual users for a duration of time.
+  - A linear "ramp" in arrival can be also be created with the `rampTo` option
 2. `arrivalCount` - specify the number of users to create over a period of time.
 3. `pause` - pause and do nothing for a duration of time.
 
@@ -48,6 +49,12 @@ Examples:
 Create 50 virtual users every second (on average) for 5 minutes:
 ```javascript
 { "duration": 300, "arrivalRate": 50 }
+```
+
+Ramp up arrival rate from 10 to 50 over 2 minutes:
+
+```javascript
+{ "duration": 120, "arrivalRate": 10, "rampTo": 50 }
 ```
 
 Create 20 virtual users in 60 seconds (one every 3 seconds on average)
