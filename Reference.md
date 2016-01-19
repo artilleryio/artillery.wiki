@@ -134,3 +134,34 @@ You can specify a number of named environments with associated configuration. E.
 ```
 
 Choose an environment on the command line with the `-e` argument; e.g. `-e staging`.
+
+## Payloads
+
+In some cases it is useful to be able to inject data from external files into your test scenarios. For example, you might have a list of usernames and passwords that you want to use to test the auth endpoint in your API.
+
+Payload files are in the CSV format and Minigun allows you to map each of the rows to a variable name that can be used in scenario definitions. For example:
+
+```javascript
+{
+  "config": {
+    // other config...
+    "payload": {
+      "path": "users.csv", // path is relative to the location of the test script
+      "fields": ["username", "password"]
+    }
+  },
+  "scenarios": [
+    {
+      "get": "/auth",
+      "json": {
+        "username": "{{ username }}",
+        "password": "{{ password }}"
+      }
+    }
+  ]
+}
+```
+
+`"payload"` can also be an an array of such objects.
+
+Rows from the CSV file are picked *at random*.
