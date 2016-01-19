@@ -152,7 +152,7 @@ Payload files are in the CSV format and Minigun allows you to map each of the ro
   },
   "scenarios": [
     {
-      "get": "/auth",
+      "post": "/auth",
       "json": {
         "username": "{{ username }}",
         "password": "{{ password }}"
