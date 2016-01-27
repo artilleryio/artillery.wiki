@@ -10,7 +10,6 @@ A Artillery script is made up of `config` and `scenarios` sections.
 - `payload` - used for importing variables from a CSV file; see below
 - `defaults` - set default headers that will apply to all HTTP requests
 - `ensure` - cause Artillery to return with a non-zero error code under certain result conditions. Useful for CI
-- `mode` - distribution mode used to spread requests over the duration of the test. Can be `poisson` or `uniform`. Defaults to `poisson`
 - `tls` - configure how Artillery handles self-signed certificates. See [HTTP Features](https://github.com/shoreditch-ops/artillery/wiki/HTTP-Features)
 
 ### `scenarios` (required)
