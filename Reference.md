@@ -1,6 +1,6 @@
-# Minigun Script Reference
+# Artillery Script Reference
 
-A Minigun script is made up of `config` and `scenarios` sections.
+A Artillery script is made up of `config` and `scenarios` sections.
 
 ### `config`
 
@@ -9,9 +9,9 @@ A Minigun script is made up of `config` and `scenarios` sections.
 - `phases` - specify the duration of the test and frequency of requests; see below
 - `payload` - used for importing variables from a CSV file; see below
 - `defaults` - set default headers that will apply to all HTTP requests
-- `ensure` - cause Minigun to return with a non-zero error code under certain result conditions. Useful for CI
+- `ensure` - cause Artillery to return with a non-zero error code under certain result conditions. Useful for CI
 - `mode` - distribution mode used to spread requests over the duration of the test. Can be `poisson` or `uniform`. Defaults to `poisson`
-- `tls` - configure how Minigun handles self-signed certificates. See [HTTP Features](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features)
+- `tls` - configure how Artillery handles self-signed certificates. See [HTTP Features](https://github.com/shoreditch-ops/artillery/wiki/HTTP-Features)
 
 ### `scenarios` (required)
 
@@ -35,11 +35,11 @@ Weights are optional, and if not specified are set to `1` (so each scenario is e
 
 #### `flow`
 
-A "flow" is an array of request descriptors, which are objects describing requests. See the [HTTP](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features) and [WebSocket](https://github.com/shoreditch-ops/minigun/wiki/WebSocket-Features) feature pages for details of these objects.
+A "flow" is an array of request descriptors, which are objects describing requests. See the [HTTP](https://github.com/shoreditch-ops/artillery/wiki/HTTP-Features) and [WebSocket](https://github.com/shoreditch-ops/artillery/wiki/WebSocket-Features) feature pages for details of these objects.
 
 #### `think`
 
-You can use a `think` step in a flow to have minigun pause between steps. Simply add:
+You can use a `think` step in a flow to have artillery pause between steps. Simply add:
 
 ```javascript
 { "think": 1 }
@@ -51,7 +51,7 @@ You can use a `think` step in a flow to have minigun pause between steps. Simply
 
 A phase is a period of the load test that can be named and have timing parameters. This can be used to do things like having a ramp-up phase following by a more intense phase.
 
-`config.phases` is an array of phase definitions that Minigun goes through sequentially. Three kinds of phases are supported:
+`config.phases` is an array of phase definitions that Artillery goes through sequentially. Three kinds of phases are supported:
 
 1. `arrivalRate` - specify the arrival rate of virtual users for a duration of time.
   - A linear "ramp" in arrival can be also be created with the `rampTo` option
@@ -139,7 +139,7 @@ Choose an environment on the command line with the `-e` argument; e.g. `-e stagi
 
 In some cases it is useful to be able to inject data from external files into your test scenarios. For example, you might have a list of usernames and passwords that you want to use to test the auth endpoint in your API.
 
-Payload files are in the CSV format and Minigun allows you to map each of the rows to a variable name that can be used in scenario definitions. For example:
+Payload files are in the CSV format and Artillery allows you to map each of the rows to a variable name that can be used in scenario definitions. For example:
 
 ```javascript
 {
