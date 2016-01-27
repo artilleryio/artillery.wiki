@@ -109,10 +109,10 @@ Cookies are remembered and re-used by individual virtual users. Custom cookies c
 
 ## TLS/SSL
 
-By default, Minigun will reject self-signed certificates. You can disable this
+By default, Artillery will reject self-signed certificates. You can disable this
 behavior (for testing in a staging environment for example):
 
-1. Pass --k (or --insecure) option to `minigun run` or `minigun quick`
+1. Pass --k (or --insecure) option to `artillery run` or `artillery quick`
 2. By setting the `config.tls` property in your test script like so:
 
 ```javascript
@@ -187,8 +187,8 @@ Use those variables in your scenarios:
 { "post": {"url": "/pets", "json": { "name": "{{ name }}", "species": "{{ species }}" }} }
 ```
 
-Then tell `minigun` to use the payload file:
+Then tell `artillery` to use the payload file:
 
 ```shell
-minigun run my_test.json -p pets.csv
+artillery run my_test.json -p pets.csv
 ```
