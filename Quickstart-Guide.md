@@ -1,12 +1,12 @@
 # Quickstart Guide
 
-## Install Minigun
+## Install Artillery
 
-**minigun** is available via [npm](http://npmjs.org).
+**Artillery** is available via [npm](http://npmjs.org).
 
-If you already have Node.js installed, you can install Minigun by running:
+If you already have Node.js installed, you can install Artillery by running:
 
-`npm install -g minigun`
+`npm install -g artillery`
 
 **Need to install Node.js?**
 
@@ -19,15 +19,15 @@ If you need to install Node.js and npm, you can do it by running:
 
 ## Run a quick test
 
-Minigun has a `quick` mode which allows you to use it in a way similar to `ab`.
+Artillery has a `quick` mode which allows you to use it in a way similar to `ab`.
 
 ```
-minigun quick --duration 60 --rate 20 http://my.app.dev/api/resource
+artillery quick --duration 60 --rate 20 http://my.app.dev/api/resource
 ```
 
 Will send 20 GET requests to `http://my.app.dev/api/resource` for 60 seconds.
 
-Minigun will print stats as it's running the test, and an aggregate summary at the end. It will looks like something like this:
+Artillery will print stats as it's running the test, and an aggregate summary at the end. It will looks like something like this:
 
 ```
 Complete report @ 2015-10-19T19:31:03.945Z
@@ -56,7 +56,7 @@ Complete report @ 2015-10-19T19:31:03.945Z
 You can run a more complex test script in a YAML or JSON file (e.g. `hello.yml`) with:
 
 ```
-minigun run hello.yml
+artillery run hello.yml
 ```
 
 Where your `hello.yml` contains this:
@@ -111,8 +111,8 @@ Then we define one possible scenario for every new virtual user to pick from, wh
 ## Next
 
 1. Generate a graphical report
-  Create a report from the JSON stats file that Minigun outputs for a test run with:
+  Create a report from the JSON stats file that Artillery outputs for a test run with:
   ```
-  minigun report minigun_report.json
+  artillery report report.json
   ```
-2. Read about [scripting more complex scenarios](https://github.com/shoreditch-ops/minigun/wiki/HTTP-Features) with Minigun.
+2. Read about [scripting more complex scenarios](https://github.com/shoreditch-ops/artillery/wiki/HTTP-Features) with Artillery.
