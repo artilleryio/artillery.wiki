@@ -17,6 +17,8 @@ If you need to install Node.js and npm, you can do it by running:
 - `brew install node` on OSX
 - `pacman -S nodejs` on ArchLinux
 
+**Important**: Artillery requires Node.js v4 or higher.
+
 ## Run a quick test
 
 Artillery has a `quick` mode which allows you to use it in a way similar to `ab`.
