@@ -21,7 +21,7 @@ If you need to install Node.js and npm, you can do it by running:
 
 ## Run a quick test
 
-Artillery has a `quick` mode which allows you to use it in a way similar to `ab`.
+Artillery has a `quick` mode which allows you to use it for ad-hoc testing (in a manner similar to `ab`).
 
 ```
 artillery quick --duration 60 --rate 20 http://my.app.dev/api/resource
