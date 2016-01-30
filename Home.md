@@ -15,7 +15,7 @@
 
 **Solution**: Artillery.
 
-Artillery is a command-line tool that can make HTTP requests and make lots of them very quickly (it also supports WebSockets and HTTP/2 and can be extended for any other protocol). It can be scripted to run complex transactional scenarios, and also has an `ab`-like mode for ad-hoc testing. It provides detailed statistics to help you analyse performance. It is written in Node.js and is open-source.
+Artillery is a *load-generator* with multiple protocol support (HTTP, WebSockets) and the ability to script complex virtual user behavior. It also has a `quick` mode for ad-hoc testing. It provides detailed statistics to help you analyse the performance of your application. It is capable of generating high-loads on modest hardware, is written in Node.js and is open-source.
 
 ## Table Of Contents
 
