@@ -1,6 +1,8 @@
-# Artillery Script Reference
+# Script Reference
 
-A Artillery script is made up of `config` and `scenarios` sections.
+Artillery runs scripts written as JSON or YAML files which configure the target and any default behavior, and the scenarios for virtual users that Artillery will generate.
+
+An Artillery script is made up of `config` and `scenarios` sections.
 
 ### `config`
 
