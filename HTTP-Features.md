@@ -197,7 +197,7 @@ artillery run my_test.json -p pets.csv
 
 You can use the `loop` construct to loop through a number of requests in a scenario. For example, each virtual user will send 100 `GET` requests to `/` with this scenario:
 
-```
+```javascript
 {
   "config": {
     // config here
