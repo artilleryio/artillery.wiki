@@ -192,3 +192,31 @@ Then tell `artillery` to use the payload file:
 ```shell
 artillery run my_test.json -p pets.csv
 ```
+
+## Loop through a number of requests
+
+You can use the `loop` construct to loop through a number of requests in a scenario. For example, each virtual user will send 100 `GET` requests to `/` with this scenario:
+
+```
+{
+  "config": {
+    // config here
+  },
+  "scenarios": [
+    {
+      "flow": [
+        {
+          "loop": [
+            {"get": {"url": "/"}}
+          ],
+          "count": 100
+        }
+      ]
+    }
+  ]
+}
+```
+
+If count is omitted, the loop will run indefinitely.
+
+`loop` is an array - any number of requests can be specified. Variables, cookie and response parsing will work as expected.
