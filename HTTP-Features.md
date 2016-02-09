@@ -107,6 +107,17 @@ regexps is in the works.
 
 Cookies are remembered and re-used by individual virtual users. Custom cookies can be specified with `cookie` attribute in individual requests.
 
+```javascript
+{"get":
+  {
+    "url": "/pets/",
+    "cookie": {
+      "saved": "tapir,sloth"
+    }
+  }
+}
+```
+
 ## TLS/SSL
 
 By default, Artillery will reject self-signed certificates. You can disable this
