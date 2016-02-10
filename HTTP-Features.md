@@ -8,7 +8,7 @@ Each object in the `flow` array contains one key representing the HTTP method (`
 - `json` - a JSON object to be sent in the request body
 - `body` - arbitrary data to be sent in the request body
 - `headers` - a JSON object describing header key-value pairs
-- `cookie`
+- `cookie` - a JSON object describing cookie key-value pairs
 - `capture` - use this to capture values from the JSON response body of a request and store in variables
 - `match`
 
