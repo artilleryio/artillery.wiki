@@ -13,6 +13,7 @@ An Artillery script is made up of `config` and `scenarios` sections.
 - `defaults` - set default headers that will apply to all HTTP requests
 - `ensure` - cause Artillery to return with a non-zero error code under certain result conditions. Useful for CI
 - `tls` - configure how Artillery handles self-signed certificates. See [HTTP Features](https://github.com/shoreditch-ops/artillery/wiki/HTTP-Features)
+- `timeout` - number of seconds to wait for the server to start responding (send response headers and start the response body). Default value is `10`.
 
 ### `scenarios` (required)
 
