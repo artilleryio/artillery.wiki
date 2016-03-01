@@ -24,3 +24,4 @@ Artillery is a *load-generator* with multiple protocol support (HTTP, WebSockets
 - [Scripting Reference](Reference)
 - [HTTP Features](HTTP-Features)
 - [WebSocket Features](WebSocket-Features)
+- [Miscellaneous](Miscellaneous)
