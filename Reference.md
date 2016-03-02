@@ -166,4 +166,20 @@ Payload files are in the CSV format and Artillery allows you to map each of the 
 
 `"payload"` can also be an an array of such objects.
 
-Rows from the CSV file are picked *at random*.
+### Ordering
+
+Rows from the CSV file are picked *at random* by default. To iterate through the rows in sequence (looping around and starting from the beginning after the last row has been reached), set the `"order"` attribute to `"sequence"`:
+
+```javascript
+{
+  "config": {
+    // other config...
+    "payload": {
+      "path": "users.csv", // path is relative to the location of the test script
+      "fields": ["username", "password"],
+      "order": "sequence"
+    }
+  },
+  "scenarios": [
+    // rest of the script
+```
