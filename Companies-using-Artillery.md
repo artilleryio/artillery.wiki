@@ -6,3 +6,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[Nordstrom](https://github.com/Nordstrom)** (who have also contributed to the codebase and developed some neat plugins) 👍 
 - **[Lifx](http://www.lifx.com/)** (also contributed to the codebase) 👍 
 - **[Rockwell Automation](http://www.rockwellautomation.com/)** (contributed the first version of the Socket.io engine) 👍
+- **[MSCHF](http://www.mschf.xyz/)**
