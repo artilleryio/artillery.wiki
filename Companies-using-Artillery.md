@@ -7,3 +7,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[Lifx](http://www.lifx.com/)** (also contributed to the codebase) 👍 
 - **[Rockwell Automation](http://www.rockwellautomation.com/)** (contributed the first version of the Socket.io engine) 👍
 - **[MSCHF](http://www.mschf.xyz/)**
+- **[LoadView](https://www.loadview-testing.com/)** (use Artillery for QA testing) 
