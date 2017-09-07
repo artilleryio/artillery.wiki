@@ -9,3 +9,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[LoadView](https://www.loadview-testing.com/)** (use Artillery for QA testing) 👍 
 - **[SolarWinds](http://www.solarwinds.com/)** (web socket testing) 👍
 - **[Web Hosting Buddy](https://webhostingbuddy.com/)** (load/stress testing) 👍  
+- **[Review Signal](http://reviewsignal.com/)** (load testing) 👍  
