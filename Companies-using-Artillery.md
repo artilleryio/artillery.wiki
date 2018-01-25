@@ -10,3 +10,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[SolarWinds](http://www.solarwinds.com/)** (web socket testing) 👍
 - **[Web Hosting Buddy](https://webhostingbuddy.com/)** (load/stress testing) 👍  
 - **[Review Signal](http://reviewsignal.com/)** (load testing) 👍  
+- **[FindHotel](https://www.findhotel.net/)** (load testing) 👍  
