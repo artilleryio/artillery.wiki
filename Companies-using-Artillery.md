@@ -22,3 +22,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[CampSystems](https://www.campsystems.com/)** (stress testing)
 - **[OpenSesame](https://www.opensesame.com/)** (load/stress testing)
 - **[QuickChart](https://quickchart.io)** (load/stress testing)
+- **[Initprise](https://initprise.com)** (load/stress testing)
