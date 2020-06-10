@@ -23,3 +23,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[OpenSesame](https://www.opensesame.com/)** (load/stress testing)
 - **[QuickChart](https://quickchart.io)** (load/stress testing)
 - **[Initprise](https://initprise.com)** (load/stress testing)
+- **[Beyonk](https://beyonk.com)** (load/stress testing)
