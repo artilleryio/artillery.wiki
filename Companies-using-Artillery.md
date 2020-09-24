@@ -24,3 +24,4 @@ Is your team using Artillery? Add yourself to the list!
 - **[QuickChart](https://quickchart.io)** (load/stress testing)
 - **[Initprise](https://initprise.com)** (load/stress testing)
 - **[Beyonk](https://beyonk.com)** (load/stress testing)
+- **[7digital](https://www.7digital.com)** (load/stress testing)
