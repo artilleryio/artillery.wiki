@@ -1,1 +1,3 @@
 # Skytrace 💫 
+
+- [[Getting Started]]
